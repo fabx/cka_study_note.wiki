@@ -57,5 +57,10 @@ A demo exam from Mirantis.<br>
 [https://examgator.com/download-demo?code=CKA](https://examgator.com/download-demo?code=CKA)<br>
 <br>
 
+# Kubernetes the hard ways.
+
+The original.<br>
+[https://github.com/kelseyhightower/kubernetes-the-hard-way](https://github.com/kelseyhightower/kubernetes-the-hard-way)<br>
+<br>
 
 
