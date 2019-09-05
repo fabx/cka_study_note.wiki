@@ -14,6 +14,8 @@ The incomplete guide to Kubernetes<br>
 [https://vinta.ws/code/the-complete-guide-to-google-kubernetes-engine-gke.html](https://vinta.ws/code/the-complete-guide-to-google-kubernetes-engine-gke.html)<br>
 <br>
 
+
+
 Most starred blog.<br>
 [https://github.com/walidshaari/Kubernetes-Certified-Administrator](https://github.com/walidshaari/Kubernetes-Certified-Administrator)<br>
 <br>
@@ -29,3 +31,19 @@ Dessine moi un cluster from Jerome P.<br>
 A Continio blog.<br>
 [https://www.contino.io/insights/the-ultimate-guide-to-passing-the-cka-exam](https://www.contino.io/insights/the-ultimate-guide-to-passing-the-cka-exam)<br>
 <br>
+
+# Preparation exams.
+Based on docker compose.<br>
+[https://github.com/arush-sal/cka-practice-environment](https://github.com/arush-sal/cka-practice-environment)<br>
+<br>
+
+A great exercise list with no answer …<br>
+[https://docs.google.com/document/d/1AMVwvVabPoYt-o1k8Uo7UlmlfsjQKVHDhDyKP3QqbOM/edit](https://docs.google.com/document/d/1AMVwvVabPoYt-o1k8Uo7UlmlfsjQKVHDhDyKP3QqbOM/edit)<br>
+<br>
+
+A mini shift list of exercise provided by RedHat.<br>
+[http://kubernetesbyexample.com/diy/](http://kubernetesbyexample.com/diy/)<br>
+<br>
+
+
+
