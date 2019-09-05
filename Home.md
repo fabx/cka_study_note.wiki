@@ -45,5 +45,17 @@ A mini shift list of exercise provided by RedHat.<br>
 [http://kubernetesbyexample.com/diy/](http://kubernetesbyexample.com/diy/)<br>
 <br>
 
+A must to be done.<br>
+[https://github.com/stretchcloud/cka-lab-practice/blob/master/Scheduling.md](https://github.com/stretchcloud/cka-lab-practice/blob/master/Scheduling.md)<br>
+<br>
+
+Just another lab.<br>
+[https://github.com/David-VTUK/CKA-StudyGuide](https://github.com/David-VTUK/CKA-StudyGuide)<br>
+<br>
+
+A demo exam from Mirantis.<br>
+[https://examgator.com/download-demo?code=CKA](https://examgator.com/download-demo?code=CKA)<br>
+<br>
+
 
 
