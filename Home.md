@@ -13,3 +13,19 @@ Kubernauts excel sheet.<br>
 The incomplete guide to Kubernetes<br>
 [https://vinta.ws/code/the-complete-guide-to-google-kubernetes-engine-gke.html](https://vinta.ws/code/the-complete-guide-to-google-kubernetes-engine-gke.html)<br>
 <br>
+
+Most starred blog.<br>
+[https://github.com/walidshaari/Kubernetes-Certified-Administrator](https://github.com/walidshaari/Kubernetes-Certified-Administrator)<br>
+<br>
+
+A goog CKA blog.<br>
+[https://cka-exam.blog](https://cka-exam.blog)<br>
+<br>
+
+Dessine moi un cluster from Jerome P.<br>
+[https://github.com/jpetazzo/dessine-moi-un-cluster](https://github.com/jpetazzo/dessine-moi-un-cluster)<br>
+<br>
+
+A Continio blog.<br>
+[https://www.contino.io/insights/the-ultimate-guide-to-passing-the-cka-exam](https://www.contino.io/insights/the-ultimate-guide-to-passing-the-cka-exam)<br>
+<br>
